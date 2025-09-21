@@ -1,0 +1,18 @@
+seed: 5
+
+training:
+  num_epochs: 10
+  batch_size: 128
+  word2vec_source: "glove-wiki-gigaword-100"  # or "word2vec-google-news-300"
+
+data:
+  tagset: "universal"
+  train_ratio: 0.7
+  valid_ratio: 0.15
+  embed_size: 100        # set 100 for GloVe-100; set 300 for GoogleNews-300
+  max_seq_length: 100
+
+analysis:
+  words_num: 3           # show top-N misclassified tokens
+
+model: "all"             # options: "hmm", "rnn", "lstm", "gru", "all"
